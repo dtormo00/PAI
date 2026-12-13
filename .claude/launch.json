@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "treball-final",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["C:\\Users\\dtorm\\AppData\\Local\\Temp\\claude\\be55587c0455fc59\\4e99ddab-3c79-4f52-a8b9-c46daab0e1dd\\scratchpad\\serve.js", "C:\\Users\\dtorm\\OneDrive\\Escritorio\\UNI\\PAI\\treball final", "5600"],
+      "port": 5600
+    }
+  ]
+}
